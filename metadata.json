@@ -1,0 +1,7 @@
+{
+  "name": "Whisper Chat MVP",
+  "description": "A private, secure, web-based chat room application with real-time presence and typing indicators.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
